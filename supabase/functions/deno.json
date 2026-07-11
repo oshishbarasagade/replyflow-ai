@@ -1,0 +1,15 @@
+{
+  "imports": {
+    "std/": "https://deno.land/std@0.168.0/",
+    "supabase/": "https://esm.sh/@supabase/",
+    "firebase/": "https://esm.sh/firebase-admin@12.7.0/"
+  },
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.ns", "dom"]
+  },
+  "lint": {
+    "include": ["**/*.ts"],
+    "exclude": ["_shared/"]
+  }
+}

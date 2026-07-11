@@ -1,0 +1,1 @@
+ALTER TABLE public.youtube_tokens ADD COLUMN IF NOT EXISTS channel_id TEXT;
